@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <svg width="350" height="130" viewBox="0 0 350 130" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  version="1.2" baseProfile="tiny">
+        <g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#1e5dd3" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+        >
+        <path vector-effect="none" fill-rule="evenodd" d="M11,8 L305,8 C306.657,8 308,9.34315 308,11 L308,105 C308,106.657 306.657,108 305,108 L11,108 C9.34315,108 8,106.657 8,105 L8,11 C8,9.34315 9.34315,8 11,8 M11,9 L305,9 C306.105,9 307,9.89543 307,11 L307,105 C307,106.105 306.105,107 305,107 L11,107 C9.89543,107 9,106.105 9,105 L9,11 C9,9.89543 9.89543,9 11,9 "/>
+        </g>
+        <g fill="#1e5dd3" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+        >
+        <path vector-effect="none" fill-rule="evenodd" d="M9,9 L307,9 L307,33 L9,33 L9,9"/>
+        </g>
+        <g fill="#1e5dd3" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        <image x="14" y="12" width="18" height="18" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAAZCAYAAADE6YVjAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC7ElEQVRIia2UT2xMexTHP+c3c2tUmyZt4k+f1qMd419splRLpOQl2FhVxMbKs7ERiZD405Cw8GchkVDyRORJXoiNECHorUz6BxsLQRAvYiNCTaiOO/f+jlXLTO9lBmd1f+d7zvmce+85P+E32f102qlxqlYrrAFagGlAtcL1+O8APFrS8WdM9LAqncWaUa78MuRp+8om1eAGyqzxqpxvHnT/Nb8CeJ7+q0ZtcDkcwFsxpktAzamGWYu66+srfwZiHW8rMC9MU+R4su/2cwBjlOsxk+g/3dC0/tyUKZNKBTxp65ijyM4I+Vki7h8bPRhAgYWi+l/eqbrU3dDcVApEsEeARPhbcGhGJjM0BlEY+Srqqpja22cam0M/wag9be3oRGVVhJxJDfSe/tZhBJGioEa19mx3Ou2EVXjY1larogeB0MlUw7ZiX+h0KSyKvR5aF6Y5tmILkAzTQE+m+nrvlQQBEGgv9j1r62hG2BqRkhU1B8KEsvZEVXcAtRHy3uSg+6osiBXy354fL1mxVGFTRPgDJyHnompFQmJKwUAIwdGofhDZPdN135cNGQ78secX7Ss2g7RGhF6d3e9eiarzXUgQqAV4s3RtdaB2V1Qvas2e7wHGIMWLYlWxWAtgnZFdijSGJSucSt3tefBDiG+Dgm0UAFVQZmQWtqSCQDpVdVwjwEs/IXt/BAAwlY5jsp6HiIwVygU+KKsrHeemYkPvMkG3z3fdjyVBWqZOe1czYQJDuRE+5j2y3mfiJkZr/R9VkydOmv7Jz49LEriWHLhzoRQAQLymoiKzbHrD3P+zWR3Of5bKuEN9VTV1iQSfAh+r4/5ZoJh9pQIA4sP53D9OrOLvBXV14qtiRLDW8iGfH+260JR9swd7BsuBmORA5q5ng64PnkfO9xn2PEaCAAkDwEVnohwuBwBgBDTV37vfGOkCCgagyE44Cdk403Vz5UIK6j1evHxlzMgGhWVALcoQQp+KOZ/q77lVbvFR+wLojwvlvD9s+wAAAABJRU5ErkJggg==" />
+        </g>
+        <g fill="#ffffff" fill-opacity="1" stroke="#ffffff" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+        >
+        <text fill="#ffffff" fill-opacity="1" stroke="none" xml:space="preserve" x="37" y="25" font-family="Arial" font-size="10" font-weight="700" font-style="normal"
+         >Signed By</text>
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+        >
+        <text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="90" y="76" class="Calibri" font-family="Calibri" font-size="22"
+         >${name}</text>
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+        >
+        <path vector-effect="none" fill-rule="evenodd" d="M34,100 L282,100 L282,116 L34,116 L34,100"/>
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,34,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,34,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,34,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.0253906,0,0,0.0253906,37,100)"
+        >
+        </g>
+        <g fill="#455a64" fill-opacity="1" stroke="none" transform="matrix(0.0253906,0,0,0.0253906,37,100)"
+        >
+        <path vector-effect="none" fill-rule="nonzero" d="M256,0 C179.456,0.094 117.427,62.122 117.333,138.667 L117.333,224 C117.333,229.891 122.109,234.667 128,234.667 L170.667,234.667 C176.558,234.667 181.334,229.891 181.334,224 L181.334,138.667 C181.333,97.429 214.763,64 256,64 C297.237,64 330.667,97.429 330.667,138.667 L330.667,224 C330.667,229.891 335.443,234.667 341.334,234.667 L384,234.667 C389.891,234.667 394.667,229.891 394.667,224 L394.667,138.667 C394.573,62.122 332.544,0.094 256,0 "/>
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.0253906,0,0,0.0253906,37,100)"
+        >
+        </g>
+        <g fill="#ffc107" fill-opacity="1" stroke="none" transform="matrix(0.0253906,0,0,0.0253906,37,100)"
+        >
+        <path vector-effect="none" fill-rule="nonzero" d="M128,213.333 L384,213.333 C413.455,213.333 437.333,237.211 437.333,266.666 L437.333,458.666 C437.333,488.122 413.455,512 384,512 L128,512 C98.545,512 74.667,488.122 74.667,458.667 L74.667,266.667 C74.667,237.211 98.545,213.333 128,213.333 "/>
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.0253906,0,0,0.0253906,37,100)"
+        >
+        </g>
+        <g fill="#455a64" fill-opacity="1" stroke="none" transform="matrix(0.0253906,0,0,0.0253906,37,100)"
+        >
+        <path vector-effect="none" fill-rule="nonzero" d="M309.333,330.667 C309.457,301.212 285.68,277.233 256.225,277.109 C226.77,276.985 202.791,300.762 202.667,330.217 C202.581,350.577 214.094,369.209 232.341,378.24 L224.106,435.84 C223.281,441.673 227.341,447.07 233.174,447.895 C233.668,447.965 234.167,448 234.666,448 L277.333,448 C283.224,448.06 288.048,443.333 288.107,437.442 C288.112,436.899 288.077,436.356 287.999,435.819 L279.764,378.219 C297.788,369.199 309.216,350.82 309.333,330.667 "/>
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.0253906,0,0,0.0253906,37,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.0253906,0,0,0.0253906,37,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,34,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,34,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,34,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(0.0253906,0,0,0.0253906,37,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,34,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,34,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,34,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,34,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,34,100)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#747576" fill-opacity="1" stroke="#747576" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+        >
+        <text fill="#747576" fill-opacity="1" stroke="none" xml:space="preserve" x="53" y="113" font-family="Arial" font-size="13" font-weight="400" font-style="normal"
+         >..................................</text>
+        </g>
+        <g fill="#747576" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#747576" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#747576" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        <g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+        >
+        </g>
+        </g>
+        </svg>

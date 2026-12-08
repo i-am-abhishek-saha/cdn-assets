@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g id="Frequency" transform="translate(-7 -7)">
+    <g id="Group_945" transform="translate(7 7)">
+      <circle id="SVGID" cx="16" cy="16" r="16" fill="#f1f1f1"/>
+      <path id="Path_799" d="M16.578,33.256A15.762,15.762,0,0,0,28.4,28.011V13.167A1.823,1.823,0,0,0,26.533,11.3H7.067A1.823,1.823,0,0,0,5.2,13.167V28.544A16.079,16.079,0,0,0,16.578,33.256Z" transform="translate(-0.578 -1.256)" fill="#fff"/>
+      <path id="Path_800" d="M5.2,16.367v-3.2A1.823,1.823,0,0,1,7.067,11.3H26.533A1.823,1.823,0,0,1,28.4,13.167h0v3.2Z" transform="translate(-0.578 -1.256)" fill="#1e5dd3"/>
+    </g>
+    <g id="Group_947" transform="translate(14.763 14.142)">
+      <g id="Group_946" transform="translate(0 0)">
+        <path id="Path_801" d="M.644,4.577A1.215,1.215,0,0,1-.6,3.332h0V.754A1.265,1.265,0,0,1,.733-.4,1.242,1.242,0,0,1,1.889.754V3.332A1.166,1.166,0,0,1,.644,4.577Z" transform="translate(0.956 0.846)" fill="#f2bf19"/>
+        <path id="Path_802" d="M.6-.278A.986.986,0,0,1,1.578.7V3.278a1,1,0,0,1-1.067.889.956.956,0,0,1-.889-.889V.7A1.051,1.051,0,0,1,.6-.278M.6-.9A1.593,1.593,0,0,0-1,.7h0V3.278a1.593,1.593,0,0,0,1.6,1.6,1.593,1.593,0,0,0,1.6-1.6V.7A1.593,1.593,0,0,0,.6-.9Z" transform="translate(1 0.9)" fill="#f1f1f1"/>
+      </g>
+    </g>
+    <g id="Group_949" transform="translate(28.02 14.142)">
+      <g id="Group_948" transform="translate(0 0)">
+        <path id="Path_803" d="M-.957,4.556A1.215,1.215,0,0,1-2.2,3.311V.733A1.17,1.17,0,0,1-1.046-.6,1.222,1.222,0,0,1,.288.556V3.311A1.215,1.215,0,0,1-.957,4.556Z" transform="translate(2.557 0.867)" fill="#f2bf19"/>
+        <path id="Path_804" d="M-1-.278A.986.986,0,0,1-.022.7V3.278A1.056,1.056,0,0,1-.911,4.344a1.056,1.056,0,0,1-1.067-.889V.7A.986.986,0,0,1-1-.278M-1-.9A1.593,1.593,0,0,0-2.6.7h0V3.278A1.593,1.593,0,0,0-1,4.878a1.593,1.593,0,0,0,1.6-1.6V.7A1.653,1.653,0,0,0-1-.9Z" transform="translate(2.6 0.9)" fill="#f1f1f1"/>
+      </g>
+    </g>
+    <rect id="Rectangle_553" width="3.111" height="3.111" transform="translate(14.644 24.956)" fill="#7aa7f7"/>
+    <rect id="Rectangle_554" width="3.111" height="3.111" transform="translate(21.489 24.956)" fill="#7aa7f7"/>
+    <rect id="Rectangle_555" width="3.111" height="3.111" transform="translate(28.244 24.956)" fill="#eb2424"/>
+    <rect id="Rectangle_556" width="3.111" height="3.111" transform="translate(14.644 31.356)" fill="#f2bf19"/>
+    <rect id="Rectangle_557" width="3.111" height="3.111" transform="translate(21.489 31.356)" fill="#34aa44"/>
+    <rect id="Rectangle_558" width="3.111" height="3.111" transform="translate(28.244 31.356)" fill="#7aa7f7"/>
+    <g id="Group_951" transform="translate(16.357 25.532)">
+      <circle id="Ellipse_172" cx="6.578" cy="6.578" r="6.578" transform="translate(0 0)" fill="#34aa44"/>
+      <circle id="Ellipse_173" cx="4.356" cy="4.356" r="4.356" transform="translate(2.222 2.222)" fill="#fff"/>
+      <g id="Group_950" transform="translate(6.305 3.316)">
+        <path id="Path_805" d="M.489,2.978a.327.327,0,0,1-.267-.089L-2,.667V-2.444A.382.382,0,0,1-1.644-2.8a.382.382,0,0,1,.356.356h0V.311L.756,2.356a.4.4,0,0,1,0,.444h0C.667,2.889.578,2.978.489,2.978Z" transform="translate(2 2.8)" fill="#747576"/>
+      </g>
+    </g>
+  </g>
+</svg>

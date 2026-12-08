@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g id="Criteria" transform="translate(-7 -7)">
+    <g id="Wrapper" transform="translate(7 7)">
+      <circle id="Ellipse_178" cx="16" cy="16" r="16" fill="#f1f1f1"/>
+      <path id="Path_833" d="M27.378,11.378V27.2A15.986,15.986,0,1,0,0,16,16.325,16.325,0,0,0,4.622,27.289V11.378Z" fill="#fff"/>
+      <path id="Path_834" d="M16.578,33.422a16.079,16.079,0,0,0,11.378-4.711V12.8H5.2V28.622A15.652,15.652,0,0,0,16.578,33.422Z" transform="translate(-0.578 -1.422)" fill="#fff"/>
+      <path id="Path_835" d="M5.2,12.433V9.767A1.081,1.081,0,0,1,6.267,8.7H26.889a1.081,1.081,0,0,1,1.067,1.067v2.667Z" transform="translate(-0.579 -0.967)" fill="#1e5dd3"/>
+      <circle id="Ellipse_179" cx="0.533" cy="0.533" r="0.533" transform="translate(20.799 9.246)" fill="#fff"/>
+      <circle id="Ellipse_180" cx="0.533" cy="0.533" r="0.533" transform="translate(22.489 9.246)" fill="#fff"/>
+      <circle id="Ellipse_181" cx="0.533" cy="0.533" r="0.533" transform="translate(24.266 9.246)" fill="#fff"/>
+    </g>
+    <g id="Boxes" transform="translate(15.711 21.488)">
+      <path id="Rectangle_559" d="M18.311,23.3H21.6a1.558,1.558,0,0,1,1.511,1.511V28.1A1.558,1.558,0,0,1,21.6,29.611H18.311A1.558,1.558,0,0,1,16.8,28.1V24.811A1.447,1.447,0,0,1,18.311,23.3Z" transform="translate(-16.8 -23.3)" fill="#7aa7f7"/>
+      <path id="Path_966" d="M27.833,23.3h3.556a1.367,1.367,0,0,1,1.333,1.333v3.644a1.367,1.367,0,0,1-1.333,1.333H27.833A1.367,1.367,0,0,1,26.5,28.278V24.633A1.26,1.26,0,0,1,27.833,23.3Z" transform="translate(-17.879 -23.3)" fill="#f2bf19"/>
+      <path id="Rectangle_561" d="M18.311,32.6H21.6a1.558,1.558,0,0,1,1.511,1.511V37.4A1.558,1.558,0,0,1,21.6,38.911H18.311A1.558,1.558,0,0,1,16.8,37.4V34.111A1.5,1.5,0,0,1,18.311,32.6Z" transform="translate(-16.8 -24.333)" fill="#eb2424"/>
+      <path id="Rectangle_562" d="M29.611,32.6h0a3.149,3.149,0,0,1,3.111,3.111h0a3.149,3.149,0,0,1-3.111,3.111h0A3.149,3.149,0,0,1,26.5,35.711h0A3.149,3.149,0,0,1,29.611,32.6Z" transform="translate(-17.879 -24.333)" fill="#34aa44"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g id="Name_Icon" data-name="Name Icon" transform="translate(0.17 0.291)">
+    <g id="Wrapper">
+      <circle id="Ellipse_1052" data-name="Ellipse 1052" cx="16" cy="16" r="16" transform="translate(-0.17 -0.291)" fill="#fff"/>
+    </g>
+    <g id="copy" transform="translate(5.466 8.991)">
+      <path id="Path_5820" data-name="Path 5820" d="M24.79,41.818a15.081,15.081,0,0,0,10.79-4.556V25.274a2.247,2.247,0,0,0-.06-.659H32.1c-.12,0-.12-.06-.18-.06l-.06-.06A2,2,0,0,1,30.3,22.517v-3c0-.12-.18-.24-.24-.3a.986.986,0,0,0-.539-.12H15.978A2,2,0,0,0,14,21.078V37.9C16.875,40.777,20.594,41.818,24.79,41.818Z" transform="translate(-14 -19.1)" fill="#1c5bd1"/>
+      <path id="Path_5821" data-name="Path 5821" d="M45.9,24.275,41.22,19.6a1.822,1.822,0,0,0-.42-.3v3.417a2,2,0,0,0,1.978,1.978h3.477A2.239,2.239,0,0,0,45.9,24.275Z" transform="translate(-24.735 -19.18)" fill="#7aa7f7"/>
+      <path id="Path_5822" data-name="Path 5822" d="M33.668,49.259H21.38a.48.48,0,1,1,0-.959H33.668a.516.516,0,0,1,.48.48A.473.473,0,0,1,33.668,49.259Z" transform="translate(-16.764 -30.797)" fill="#7aa7f7"/>
+      <path id="Path_5823" data-name="Path 5823" d="M32.494,51.959H26.98a.48.48,0,1,1,0-.959h5.515a.516.516,0,0,1,.48.48A.473.473,0,0,1,32.494,51.959Z" transform="translate(-19.007 -31.212)" fill="#7aa7f7"/>
+    </g>
+    <g id="Tick" transform="translate(9.427 11.42)">
+      <path id="Path_5824" data-name="Path 5824" d="M28.792,36.783a5.392,5.392,0,1,1,5.392-5.392A5.4,5.4,0,0,1,28.792,36.783Z" transform="translate(-22.787 -25.387)" fill="#66bf72"/>
+      <path id="Path_5825" data-name="Path 5825" d="M28.4,26.225A4.779,4.779,0,1,1,23.625,31,4.785,4.785,0,0,1,28.4,26.225M28.4,25a6,6,0,1,0,6,6,6.014,6.014,0,0,0-6-6Z" transform="translate(-22.4 -25)" fill="#34aa44"/>
+    </g>
+    <path id="Path_5826" data-name="Path 5826" d="M29.6,35.511a.556.556,0,0,1-.429-.184l-1.287-1.287a.65.65,0,0,1,.919-.919l.8.8,2.634-2.634a.65.65,0,1,1,.919.919l-3.063,3.063A.733.733,0,0,1,29.6,35.511Z" transform="translate(-15.026 -15.942)" fill="#fff"/>
+  </g>
+</svg>

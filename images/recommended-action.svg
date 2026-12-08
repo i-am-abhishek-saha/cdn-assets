@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 25.3.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 36 36" style="enable-background:new 0 0 36 36;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#F1F1F1;}
+	.st1{fill:#FFFFFF;}
+	.st2{fill:#1C5BD1;}
+	.st3{fill:#7AA7F7;}
+	.st4{fill:#33AA49;}
+	.st5{fill:#F2BF19;}
+	.st6{fill:#D7393D;}
+</style>
+<g id="testplan-methodology" transform="translate(-0.1 -0.1)">
+	<circle id="Ellipse_188" class="st0" cx="18.1" cy="18.1" r="18"/>
+	<path id="Path_838" class="st1" d="M18.1,36.1c4.8,0,9.5-1.9,12.9-5.3V12.9H5.2v17.8C8.6,34.1,13.2,36.1,18.1,36.1z"/>
+	<path id="Path_839" class="st2" d="M5.2,13V10c0-0.6,0.6-1.2,1.2-1.2h23.2c0.6,0,1.2,0.6,1.2,1.2V13H5.2z"/>
+	<circle id="Ellipse_189" class="st1" cx="24.1" cy="11" r="0.6"/>
+	<circle id="Ellipse_190" class="st1" cx="26" cy="11" r="0.6"/>
+	<circle id="Ellipse_191" class="st1" cx="28" cy="11" r="0.6"/>
+	<g id="Group_960" transform="translate(11.161 33.061)">
+		<path id="Path_840" class="st3" d="M14.3-2.1H-0.5c-0.3,0-0.6-0.3-0.6-0.6s0.3-0.6,0.6-0.6h14.8c0.3,0,0.6,0.3,0.6,0.6
+			C14.9-2.4,14.6-2.1,14.3-2.1C14.3-2.1,14.3-2.1,14.3-2.1z"/>
+		<path id="Path_841" class="st3" d="M10.2,0.7H3.5c-0.3,0-0.6-0.3-0.6-0.6c0-0.3,0.3-0.6,0.6-0.6h6.6c0.3,0,0.6,0.3,0.6,0.6
+			C10.8,0.4,10.5,0.7,10.2,0.7C10.2,0.7,10.2,0.7,10.2,0.7z"/>
+	</g>
+	<g id="Group_961" transform="translate(12.39 17.53)">
+		<path id="Path_842" class="st2" d="M4.8-0.4h1.6v0.9h4.9v-2.2H6.4v0.9h-2v1.2c0.2,0.1,0.3,0.1,0.4,0.2L4.8-0.4z M10-0.9h0.4v0.4
+			H10L10-0.9z M9.1-0.9h0.4v0.4H9.1L9.1-0.9z M8.2-0.9h0.4v0.4H8.2V-0.9z M7.3-0.9h0.4v0.4H7.3L7.3-0.9z"/>
+		<path id="Path_843" class="st4" d="M5.8,9h1v0.9h4.9V7.7H6.8v0.9h-1V9z M10.4,8.6h0.4V9h-0.4V8.6z M9.5,8.6h0.4V9H9.5V8.6z
+			 M8.6,8.6H9V9H8.6V8.6z M7.7,8.6h0.4V9H7.7V8.6z"/>
+		<path id="Path_844" class="st5" d="M2.8,10.8c0.7,0,1.3-0.6,1.3-1.3H1.4C1.5,10.2,2.1,10.8,2.8,10.8z"/>
+		<path id="Path_845" class="st5" d="M4.4,8.6H1.3c-0.1,0-0.2,0.1-0.2,0.2C1.1,8.9,1.2,9,1.3,9h3.1c0.1,0,0.2-0.1,0.2-0.2
+			C4.6,8.7,4.5,8.6,4.4,8.6z"/>
+		<path id="Path_846" class="st5" d="M5.8,6.1L5.9,6c0.2-0.3,0.4-0.7,0.5-1.1V4.8l0.5-0.2v-1L6.4,3.4V3.3C6.4,2.9,6.2,2.5,5.9,2.2
+			L5.8,2.1L6,1.6L5.3,0.9L4.8,1.1L4.7,1C4.4,0.7,4,0.6,3.6,0.5H3.5L3.3,0h-1L2.1,0.6H2C1.6,0.6,1.2,0.8,0.9,1.1L0.8,1.2L0.3,1
+			l-0.7,0.6l0.2,0.5l-0.1,0.1c-0.2,0.3-0.4,0.7-0.5,1.1v0.1l-0.4,0.2v1l0.5,0.2v0.1C-0.7,5.3-0.5,5.7-0.2,6l0.1,0.1l-0.3,0.5
+			l0.7,0.7l0.5-0.2l0.1,0.1C1,7.3,1.2,7.3,1.3,7.4l0.1,0.1v0.7h2.7V7.5l0.1-0.1c0.2-0.1,0.3-0.1,0.4-0.2l0.1-0.1l0.5,0.2l0.7-0.7
+			L5.8,6.1z M2.8,6.5C1.4,6.5,0.3,5.4,0.3,4c0-1.4,1.1-2.5,2.5-2.5S5.3,2.6,5.3,4l0,0C5.3,5.4,4.2,6.5,2.8,6.5
+			C2.8,6.5,2.8,6.5,2.8,6.5L2.8,6.5z"/>
+		<circle id="Ellipse_192" class="st6" cx="2.8" cy="4.1" r="1.1"/>
+	</g>
+</g>
+</svg>
